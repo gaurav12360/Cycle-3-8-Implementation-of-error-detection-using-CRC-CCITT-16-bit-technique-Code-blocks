@@ -1,8 +1,8 @@
 # 8 Implementation of error detection using CRC CCITT [16 bit] technique
 
 # CRC-16 Bit Error Detection 
-# Kishore N
-# 212223065001
+# Gaurav Chezhian N
+# 212223060065
 ## 🧠 AIM
 To write a program for error detection using the Cyclic Redundancy Check (CRC-16 bit) technique.
 
